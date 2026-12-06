@@ -8,10 +8,10 @@ import (
 )
 
 const (
-	studentName  = "Angel Emanuel Rodriguez Corado"
-	favorite     = "VIBE - Farruko"
-	favoriteType = "cancion"
-	apiVersion   = "1.0.0"
+    studentName  = "Angel Emanuel Rodriguez Corado"
+    favorite     = "CVRBON VRMOR - Farruko"
+    favoriteType = "album"
+    apiVersion   = "1.0.1"
 )
 
 type FavoriteResponse struct {
